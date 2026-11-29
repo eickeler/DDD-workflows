@@ -10,7 +10,11 @@ env:
   SOURCE_URL: https://www.gnu.org/software/ddd/
   TARGET_REPO: eickeler/DDD-website-mirror
   TARGET_BRANCH: main
- 
+  
+concurrency:
+  group: ddd-website-mirror
+  cancel-in-progress: false 
+  
 jobs:
   mirror:
     runs-on: ubuntu-latest
