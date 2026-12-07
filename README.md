@@ -46,3 +46,7 @@ DDD is a graphical front-end for command-line debuggers like GDB.
 - Nightly tarballs are intended for testing and convenience; for stable releases, refer to the DDD homepage.
 
 - Licensing and copyrights belong to the GNU DDD project.
+
+  
+## Packaging status
+[![Packaging status](https://repology.org/badge/vertical-allrepos/ddd.svg?columns=3&minversion=3.4.0)](https://repology.org/project/ddd/versions)
